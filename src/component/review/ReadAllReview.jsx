@@ -65,8 +65,7 @@ const ReadAllReview = () => {
       {review.map((item, i) => {
         return (
           <div key={i} className="card">
-            <p>Product is {item.product.name}</p>
-            <p>password is {item.user.name}</p>
+            <p>Product is {item.product?.name}</p>
             <p>profileImage is {item.description}</p>
             <button onClick={handleView(item.id)}>view</button> 
             <button onClick={handleEdit(item.id)}>Edit</button>
